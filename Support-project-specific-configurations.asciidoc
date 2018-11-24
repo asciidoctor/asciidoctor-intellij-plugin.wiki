@@ -8,7 +8,7 @@ While you have all the settings in your root document, all files that you includ
 
 ## Solution
 
-A file called _.asciidoctorconfig_ will contain a snippet that will be pre-pended before rendering the asciidoctor file.
+A file called _.asciidoctorconfig_ will contain a snippet that will be pre-pended before rendering the Asciidoc file.
 
 Sample content: 
 
@@ -22,22 +22,22 @@ The handling will be a mixture of behaviors like https://editorconfig.org/[_.asc
 
 ## Behavior
 
-The order of processing will be as follows: 
+The internal order of processing is as follows: 
 
 1. load the _.asciidoctorconfig_ file from the root of the project tree (most general configuration)
 2. load the _.asciidoctorconfig_ files from the different directories leading to the specific file to be rendered
 3. load the _.asciidoctorconfig_ file from current folder where the file to be rendered resides (most specific to the file opened)
-4. now prepend all the files found in the previous steps to the file to be rendered and render it in the preview.
+4. Prepend all the files found in the previous steps to the file to be rendered and render it in the preview.
 
 ## Benefits
 
 * project specific configuration is possible
 * hierarchical configuration is possible
-* you can use the asciidoc syntax you are familiar with (you can even use includes and other elements as well)
+* you can use the Asciidoc syntax you are familiar with (you can even use includes and other elements as well)
 
 ## Ecosystem
 
-While this is currently only supported by the IntelliJ plugin, you can use Asciidoc's include syntax to to include the _.asciidoctorconfig_ files in your root document and use the same settings to render your final document.
+While this is currently only supported by the IntelliJ plugin, you can use Asciidoc's include syntax to include the _.asciidoctorconfig_ files in your root document and use the same settings to render your final document.
 
 ----
 // root.adoc
