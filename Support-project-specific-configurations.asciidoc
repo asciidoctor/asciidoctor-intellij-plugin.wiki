@@ -2,7 +2,7 @@ WARNING: this is an experimental feature. While it is experimental, names, conve
 
 There are usually specific settings for each project that apply to all Asciidoc sources: these might be the image directory or activating experimental options.
 
-A file called ".asciidoctorconfig" will contain a snipped that will be pre-pended before rendering the asciidoctor file.
+A file called _.asciidoctorconfig_ will contain a snippet that will be pre-pended before rendering the asciidoctor file.
 
 Sample content: 
 
@@ -12,13 +12,13 @@ Sample content:
 :icons: font
 ----
 
-The handling will be a mixture of behaviors like https://editorconfig.org/ and .gitconfig.
+The handling will be a mixture of behaviors like https://editorconfig.org/[_.asciidoctorconfig_] and _.gitconfig._
 
 The order of processing will be as follows: 
 
-1. load the .asciidoctor file from the root of the project tree (most general configuration)
-2. load the .asciidoctor files from the different directories leading to the specific file to be rendered
-3. load the .asciidoctor file from current folder where the file to be rendered resides (most specific to the file opened)
+1. load the _.asciidoctorconfig_ file from the root of the project tree (most general configuration)
+2. load the _.asciidoctorconfig_ files from the different directories leading to the specific file to be rendered
+3. load the _.asciidoctorconfig_ file from current folder where the file to be rendered resides (most specific to the file opened)
 4. now prepend all the files found in the previous steps to the file to be rendered and render it in the preview.
 
 Benefits of the solution: 
