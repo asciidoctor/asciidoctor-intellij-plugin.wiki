@@ -3,7 +3,8 @@ WARNING: This is an experimental feature starting with version 0.22.0. While it 
 ## Problem
 
 There are usually specific settings for each project that apply to all Asciidoc sources: these might be the image directory or activating experimental options.
-While you have all the settings in your parent document, all files that you includes will not have these settings.
+
+While you have all the settings in your root document, all files that you include will not have these settings when they render in your IDE in the preview.
 
 ## Solution
 
