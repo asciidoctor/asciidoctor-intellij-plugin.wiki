@@ -1,4 +1,4 @@
-WARNING: This is an experimental feature. While it is experimental, names, conventions and functionality may change
+WARNING: This is an experimental feature starting with version 0.22.0. While it is experimental, names, conventions and functionality may change
 
 There are usually specific settings for each project that apply to all Asciidoc sources: these might be the image directory or activating experimental options.
 
