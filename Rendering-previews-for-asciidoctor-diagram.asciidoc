@@ -4,5 +4,11 @@ Most of the time you can make diagrams work by adding the executable (like Graph
 
 If this doesn't work for you, there are other possibilities depending on the plugin. Plantuml will search for Graphviz using multiple well-known folders and will look for the executable. If an environment variable _GRAPHVIZ_DOT_ exists, it will use the executable stated there. 
 
-If you still receive an error message like "Could not find the 'dot' executable in PATH; add it to the PATH or specify its location using the 'graphvizdot' document attribute", go to the settings of the AsciiDoc plugin, and add it as an attribute. 
+If you still receive an error message like 
+
+____
+Could not find the 'dot' executable in PATH; add it to the PATH or specify its location using the 'graphvizdot' document attribute
+____
+
+please go to the settings of the AsciiDoc plugin, and add it as an attribute. 
 
