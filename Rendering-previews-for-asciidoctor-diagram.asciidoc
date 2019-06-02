@@ -10,7 +10,7 @@ ____
 Could not find the 'dot' executable in PATH; add it to the PATH or specify its location using the 'graphvizdot' document attribute
 ____
 
-please go to the settings of the AsciiDoc plugin, and add it as an attribute. For the error message above the attribute will be `graphvizdot  and the value will be a complete path including the executable like for example `C:\Program Files (x86)\Graphviz2.38\bin\dot.exe`
+please go to the settings of the AsciiDoc plugin, and add it as an attribute. For the error message above the attribute will be `graphvizdot` and the value will be a complete path including the executable like for example `C:\Program Files (x86)\Graphviz2.38\bin\dot.exe`
 
 
 
