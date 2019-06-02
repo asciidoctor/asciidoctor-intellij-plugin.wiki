@@ -1,0 +1,2 @@
+When using https://github.com/asciidoctor/asciidoctor-diagram[asciidoctor-diagram], some of the diagrams will need external helper applications like for example https://www.graphviz.org/[Graphviz] for creating the diagram.
+
