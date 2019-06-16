@@ -1,3 +1,6 @@
+// please keep the title of the page "Blurry preview", as it is linked in a notification of the plugin. 
+// if you change the title of the page, the link in the notification needs to change as well.
+
 ## How do I know that I am affected?
 
 When you open the preview of the AsciiDoc Plugin, the preview is blurry: While the characters in the editor on the left look sharp, the characters in the preview on the right look blurry.
