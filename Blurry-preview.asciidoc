@@ -1,0 +1,43 @@
+## How do I know that I am affected?
+
+When you open the preview of the AsciiDoc Plugin, the preview is blurry: While the characters in the editor on the left look sharp, the characters in the preview on the right look blurry.
+
+You can see examples of this in the https://youtrack.jetbrains.com/issue/[JetBrains Ticket IDEA-213110]
+ 
+## When does this happen?
+
+The current combination seems to be: 
+
+* Operating System Windows 10
+* A high resolution display with a fractional scaling (for example 125% or 175%)
+* IntelliJ running on JDK 8 / JetBrains Runtime 8
+
+## How do I fix this?
+
+There are two alternatives to fix this:
+
+### Stay on JDK 8 and set an additional property
+
+* Go to "Help | Edit Custom VM Options..."
+* Remove any previous set option containing `sun.java2d.uiScale.enabled`
+* Add the following line to the options:
++
+----
+-Dsun.java2d.uiScale.enabled=false
+----
+
+## Upgrade to JDK 11 for running the IDE 
+
+Use one of the following options:
+
+* Download IntelliJ (or PyCharm, WebStorm, etc.) with JetBrains Runtime 11 (JBR11).
+This is available from release 2019.1, and will be the default starting from 2019.2. + 
+When downloading click on the format (pre-populated with .EXE for windows users) to select the JBR11 bundle https://www.jetbrains.com/idea/download/#section=windows[from the download page].
+
+* Use the https://www.jetbrains.com/toolbox/[JetBrains Toolbox application^] to download the JBR11 version
+
+* Follow the manual steps listed in the https://intellij-support.jetbrains.com/hc/en-us/articles/206544879-Selecting-the-JDK-version-the-IDE-will-run-under[Selecting the JDK version the IDE will run under] in the JetBrains knowledge base.
+
+## Help, my preview is still blurry!
+
+Please open a GitHub issue so we can investigate this issue further.
