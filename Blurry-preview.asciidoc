@@ -10,13 +10,13 @@ The current combination seems to be:
 
 * Operating System Windows 10
 * A high resolution display with a fractional scaling (for example 125% or 175%)
-* IntelliJ running on JDK 8 / JetBrains Runtime 8
+* IntelliJ running on OpenJDK 8 / JetBrains Runtime 8
 
 ## How do I fix this?
 
-There are two alternatives to fix this:
+There are two alternatives to fix this: configure options for JetBrains Runtime 8 or upgrade to JetBrains Runtime 11.
 
-### Stay on JDK 8 and set an additional property
+### Stay on JetBrains Runtime 8 and set an additional property
 
 * Go to "Help | Edit Custom VM Options..."
 * Remove any previous set option containing `sun.java2d.uiScale.enabled`
@@ -26,7 +26,7 @@ There are two alternatives to fix this:
 -Dsun.java2d.uiScale.enabled=false
 ----
 
-### Upgrade to JDK 11 for running the IDE 
+### Upgrade to JetBrains Runtime 11 for running the IDE 
 
 Use one of the following options:
 
