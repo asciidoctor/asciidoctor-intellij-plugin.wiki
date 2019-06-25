@@ -5,7 +5,7 @@
 
 When you open the preview of the AsciiDoc Plugin, the preview is blurry: While the characters in the editor on the left look sharp, the characters in the preview on the right look blurry.
 
-You can see examples of this in the https://youtrack.jetbrains.com/issue/[JetBrains Ticket IDEA-213110]
+You can see examples of this in the https://youtrack.jetbrains.com/issue/IDEA-213110[JetBrains Ticket IDEA-213110]
  
 ## When does this happen?
 
