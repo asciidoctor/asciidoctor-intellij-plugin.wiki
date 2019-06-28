@@ -1,0 +1,5 @@
+Welcome to the asciidoctor-intellij-plugin wiki!
+
+Please use the navigation on the right to select the topic you are interested in.
+
+You find a full list of features in our https://github.com/asciidoctor/asciidoctor-intellij-plugin/blob/master/FEATURES.adoc[Feature List].
