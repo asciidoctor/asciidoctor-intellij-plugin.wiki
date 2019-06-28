@@ -18,7 +18,7 @@ Sample content:
 :icons: font
 ----
 
-The handling will be a mixture of behaviors like https://editorconfig.org/[_.asciidoctorconfig_] and _.gitconfig._
+The handling will be a mixture of behaviors like https://editorconfig.org/[_.editorconfig_] and _.gitconfig._
 
 ## Behavior
 
