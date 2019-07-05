@@ -23,6 +23,10 @@ Sample content:
 
 The handling will be a mixture of behaviors like https://editorconfig.org/[_.editorconfig_] and _.gitconfig._
 
+Please note that ifndef/ifdef macros won't work if you include them in a file called _.asciidoctorconfig_ (they work only in files that have the extension _.adoc_)
+
+To work around this, you can also name the file _.asciidoctorconfig.adoc_
+
 ## Behavior
 
 The internal order of processing is as follows: 
@@ -53,6 +57,3 @@ While this is currently only supported by the IntelliJ plugin, you can use Ascii
 
 \include::chapter01.adoc[]
 ----
-
-Please note that ifndef/ifdef macros won't work if you include them in a file called _.asciidoctorconfig_ (they work only in files that have the extension _.adoc_)
-
