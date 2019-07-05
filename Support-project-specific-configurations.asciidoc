@@ -10,12 +10,15 @@ While you have all the settings in your root document, all files that you includ
 
 A file called _.asciidoctorconfig_ will contain a snippet that will be pre-pended before rendering the Asciidoc file.
 
+The IntelliJ IDE also provides a variable _asciidoctorconfigdir_ that you can use to set base directory variables.
+
 Sample content: 
 
 ----
 // .asciidoctorconfig
 :experimental:
 :icons: font
+:myprojectbasedir: {asciidoctorconfigdir}
 ----
 
 The handling will be a mixture of behaviors like https://editorconfig.org/[_.editorconfig_] and _.gitconfig._
