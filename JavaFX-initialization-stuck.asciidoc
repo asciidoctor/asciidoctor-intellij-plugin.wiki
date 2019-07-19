@@ -6,13 +6,13 @@ The IDE is either stuck or (with newer versions of the plugin) will show a messa
 
 When you're running IntelliJ on Linux with a GTK3 based desktop (like Ubuntu 19.04) using the JetBrains Runtime based on OpenJDK 8, the following will happen: 
 
-*If something like this happens to you in a different environment, please open a GitHub issue to investigate it.*
+0.28.18 and later::
+The AsciiDoc plugin will show a notification "`JavaFX initialization is stuck`"
 
 0.28.17 and earlier::
 The IDE will freeze once you open a AsciiDoc document with the plugin. Actually this will happen for any JavaFX based preview, including the IntelliJ Markdown plugin.
 
-0.28.18 and later::
-The AsciiDoc plugin will show a notification "`JavaFX initialization is stuck`"
+*If something like this happens to you in a different environment, please open a GitHub issue to investigate it.*
 
 == Cause
 
