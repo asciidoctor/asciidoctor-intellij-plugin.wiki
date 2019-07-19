@@ -12,6 +12,8 @@ The IDE will freeze once you open a AsciiDoc document with the plugin. Actually 
 0.28.18 and later::
 The AsciiDoc plugin will show a notification "`JavaFX initialization is stuck`"
 
+If something like this happens to you in a different environment, please open a GitHub issue to investigate it.
+
 == Cause
 
 The JetBrains Runtime based on OpenJDK 8 (aka JBR8) doesn't include jre64/lib/amd64/libglassgtk3.so that is needed to run JavaFX in GTK3 environments.
