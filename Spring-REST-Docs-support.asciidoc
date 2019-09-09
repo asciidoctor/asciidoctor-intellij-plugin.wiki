@@ -11,6 +11,7 @@ This feature is currently only available in the preview-releases of the plugin.
 == Detection of Spring REST Docs
 
 The plugin will auto-detect Spring REST Docs by the folder `generated-snippets` that for Gradle builds is created in the `build` folder or for Maven builds created in the `target` folder. 
+The current file being edited must be in a folder in or below the Gradle `build.gradle` or Maven `pom.xml` file.
 
 == Support provided by the plugin
 
