@@ -1,0 +1,5 @@
+This plugin supports the user writing https://docs.spring.io/spring-restdocs/docs/current/reference/html5/[Spring REST Docs].
+
+== Pre-Requisites
+
+== Support provided by the plugin
