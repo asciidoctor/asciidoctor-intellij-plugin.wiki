@@ -1,6 +1,6 @@
 ## Why to use the JavaFX preview
 
-The JavaFX preview provides better HTML preview and additional features like scoll-to-view, showing rendered images from diagrams
+The JavaFX preview provides better HTML preview and additional features like scoll-to-view and opening links in the browser.
 
 ## When you can use JavaFX preview
 
