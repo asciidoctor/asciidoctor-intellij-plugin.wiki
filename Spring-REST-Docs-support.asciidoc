@@ -2,4 +2,7 @@ This plugin supports the user writing https://docs.spring.io/spring-restdocs/doc
 
 == Pre-Requisites
 
+You need to upgrade to version 0.30.3 or later of the plugin.
+This feature is currently only available in the preview-releases of the plugin.
+
 == Support provided by the plugin
