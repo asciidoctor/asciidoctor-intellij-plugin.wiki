@@ -3,6 +3,8 @@ This plugin supports the developer writing https://docs.spring.io/spring-restdoc
 Spring REST Docs allows the developer to write API documentation using information recorded from test cases. 
 These ensure that the examples in the documentation work with the current version of the code.
 
+When running the tests, Sprig REST Docs creates a folder `generated-snippets` with the recorded examples.
+
 == Pre-Requisites
 
 You need to upgrade to version 0.30.3 or later of the plugin.
