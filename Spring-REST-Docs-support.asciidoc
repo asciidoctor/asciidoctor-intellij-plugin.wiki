@@ -1,11 +1,16 @@
-This plugin supports the user writing https://docs.spring.io/spring-restdocs/docs/current/reference/html5/[Spring REST Docs].
+This plugin supports the developer writing https://docs.spring.io/spring-restdocs/docs/current/reference/html5/[Spring REST Docs].
+
+Spring REST Docs allows the developer to write API documentation using information recorded from test cases. 
+These ensure that the examples in the documentation work with the current version of the code.
 
 == Pre-Requisites
 
 You need to upgrade to version 0.30.3 or later of the plugin.
 This feature is currently only available in the preview-releases of the plugin.
 
-(work in progress)
+== Detection of Spring REST Docs
+
+The plugin will auto-detect Spring REST Docs by the folder `generated-snippets` that for Gradle builds is created in the `build` folder or for Maven builds created in the `target` folder. 
 
 == Support provided by the plugin
 
