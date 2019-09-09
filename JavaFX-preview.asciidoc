@@ -5,7 +5,8 @@ The JavaFX preview provides better HTML preview and additional features like sco
 ## When you can use JavaFX preview
 
 The JavaFX preview works on a 64bit JDK and needs JavaFX installed. 
-Please use the JDK provided by JetBrains for best results. 
+Please use the JDK provided by JetBrains for best results.
+Please use the JetBrains OpenJDK 11 runtime whenever possible.
 
 ## Known Problems with Non-JetBrains-JDKs
 
