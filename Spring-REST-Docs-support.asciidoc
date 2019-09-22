@@ -10,8 +10,7 @@ This plugin supports the developers writing when documenting their Spring REST D
 
 == Pre-Requisites
 
-You need to upgrade to version 0.30.3 or later of the plugin.
-This feature is currently only available in the preview-releases of the plugin.
+You need to upgrade to version 0.30.6 or later of the plugin.
 Initial support has been added in issue https://github.com/asciidoctor/asciidoctor-intellij-plugin/issues/312[#312].
 
 == Detection of Spring REST Docs
