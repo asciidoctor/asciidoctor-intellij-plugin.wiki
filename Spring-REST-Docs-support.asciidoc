@@ -1,4 +1,5 @@
 == About
+:experimental:
 
 https://docs.spring.io/spring-restdocs/docs/current/reference/html5/[Spring REST Docs] allows the developer to write API documentation using information recorded in test cases. 
 These ensure that the examples in the documentation work with the current version of the code.
@@ -29,12 +30,18 @@ Once the plugin detects Spring REST Docs it
 ----
 \include::{snippets}/headers-example/response-headers.adoc[]
 ----
++
+File names auto-complete when using kbd:[Ctrl+Space].
+Press kbd:[Ctrl+B] to navigate to the folder or file.
 
 * activates the operation:xxx[] macro, therefore the following works:
 +
 ----
 operation::index-example[snippets='response-fields,http-response,links']
 ----
++
+Operation names auto-complete when using kbd:[Ctrl+Space].
+Press kbd:[Ctrl+B] to navigate to the folder.
 
 == Example project
 
