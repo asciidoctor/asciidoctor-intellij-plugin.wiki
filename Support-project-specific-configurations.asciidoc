@@ -25,7 +25,7 @@ The handling will be a mixture of behaviors like https://editorconfig.org/[_.edi
 
 Please note that ifndef/ifdef macros won't work if you include them in a file called _.asciidoctorconfig_ (they work only in files that have the extension _.adoc_)
 
-To work around this, you could rename the file to _.asciidoctorconfig.adoc_. **This is currently broken:** See issue https://github.com/asciidoctor/asciidoctor-intellij-plugin/issues/374[Issue #374]
+To work around this, you could rename the file to _.asciidoctorconfig.adoc_.
 
 ## Behavior
 
