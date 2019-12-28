@@ -20,11 +20,11 @@ Antora will be active for all AsciiDoc files located in folders below such a fil
 
 Once the plugin detects Antora, it sets multiple attributes to allow referencing files with the current Antora module:
 
-imagesdir:: pointing to `assets/images` of the current module
+imagesdir:: pointing to `images` of the current module (or `assets/images`, the Antora pre-2.1 style, if that folder exists)
 
-partialsdir:: pointing to `partials` of the current module (or `pages/_partials`, the old Antora 1.0 style, if that folder exists) 
+partialsdir:: pointing to `partials` of the current module (or `pages/_partials`, the Antora pre-1.1 style, if that folder exists) 
 
-attachmentsdir:: pointing to `assets/attachments` of the current module
+attachmentsdir:: pointing to `attachments` of the current module (or `assets/attachments`, the Antora pre-2.1 style, if that folder exists)
 
 examplesdir:: pointing to `examples` of the current module
 
