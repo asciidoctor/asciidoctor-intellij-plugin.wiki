@@ -41,7 +41,7 @@ image::animage.png[some image]
 link:{attachmentsdir}/file.zip[Download]
 
 // include content into a page
-include::{partialsdir}/some-recurring-content.adoc[]
+\include::{partialsdir}/some-recurring-content.adoc[]
 
 // include snippets from examples
 [source,java]
