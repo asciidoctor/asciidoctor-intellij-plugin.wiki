@@ -46,7 +46,7 @@ link:{attachmentsdir}/file.zip[Download]
 // include snippets from examples
 [source,java]
 ----
-\include::{examplesdir}/examples/test.java[tags=e1]
+\include::{examplesdir}/test.java[tags=e1]
 ----
 
 // reference documents in the same module
