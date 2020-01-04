@@ -18,7 +18,11 @@ Antora will be active for all AsciiDoc files located in folders below such a fil
 
 == Support provided by the plugin
 
-Once the plugin detects Antora, it sets multiple attributes to allow referencing files with the current Antora module:
+Once the plugin detects Antora, it activates the following Features:
+
+For include macros the plugin supports the Antora families like `example$` or `partial$` as long as they are module local.
+
+It sets multiple attributes to allow referencing files with the current Antora module:
 
 imagesdir:: pointing to `images` of the current module (or `assets/images`, the Antora pre-2.1 style, if that folder exists)
 
@@ -41,11 +45,13 @@ image::animage.png[some image]
 link:{attachmentsdir}/file.zip[Download]
 
 // include content into a page
+\include::partial$some-recurring-content.adoc[]
 \include::{partialsdir}/some-recurring-content.adoc[]
 
 // include snippets from examples
 [source,java]
 ----
+\include::example$test.java[tags=e1]
 \include::{examplesdir}/test.java[tags=e1]
 ----
 
