@@ -20,7 +20,8 @@ Antora will be active for all AsciiDoc files located in folders below such a fil
 
 Once the plugin detects Antora, it activates the following Features:
 
-For include macros the plugin supports the Antora families like `example$` or `partial$` as long as they are module local.
+For include and xref macros the plugin supports the Antora families as long as it can resolve the references in the current project. 
+For references outside the current module or component it locates antora.yml files find the targets of the references.
 
 It sets multiple attributes to allow referencing files with the current Antora module:
 
@@ -47,16 +48,19 @@ link:{attachmentsdir}/file.zip[Download]
 // include content into a page
 \include::partial$some-recurring-content.adoc[]
 \include::{partialsdir}/some-recurring-content.adoc[]
+\include::component:module:partial$some-recurring-content.adoc[]
 
 // include snippets from examples
 [source,java]
 ----
 \include::example$test.java[tags=e1]
 \include::{examplesdir}/test.java[tags=e1]
+\include::component:module:example$test.java[tags=e1]
 ----
 
 // reference documents in the same module
 xref:mail-component.adoc[SMTP]
+xref:component:module:mail-component.adoc[SMTP]
 ------
 
 == Example project
