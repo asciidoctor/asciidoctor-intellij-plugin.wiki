@@ -8,7 +8,7 @@ Each documentation repository is grouped around a `antora.yml` file https://docs
 
 == Pre-Requisites
 
-You need to upgrade to version 0.30.24 or later of the plugin.
+You need to upgrade to version 0.30.31 or later of the plugin.
 Initial support has been added in issue https://github.com/asciidoctor/asciidoctor-intellij-plugin/issues/373[#373].
 
 == Detection of Antora
