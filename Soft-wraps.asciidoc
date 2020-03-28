@@ -1,0 +1,4 @@
+Switching between soft wraps and hard wraps can be done through the editor's toolbar.  
+
+If you want to make this setting permanent, you can do so using:
+
