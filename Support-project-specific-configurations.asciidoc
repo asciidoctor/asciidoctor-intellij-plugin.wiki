@@ -25,7 +25,7 @@ The handling will be a mixture of behaviors like https://editorconfig.org/[_.edi
 
 Please note that ifndef/ifdef macros won't work if you include them in a file called _.asciidoctorconfig_ (they work only in files that have the extension _.adoc_)
 
-To work around this, you could rename the file to _.asciidoctorconfig.adoc_.
+To work around this, you can rename the file to _.asciidoctorconfig.adoc_. This will work the same way like _.asciidoctorconfig_.
 
 ## Behavior
 
