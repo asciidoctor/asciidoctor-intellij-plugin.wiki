@@ -44,7 +44,13 @@ The internal order of processing is as follows:
 
 ## Ecosystem
 
-While this is currently only supported by the IntelliJ plugin, you can use Asciidoc's include syntax to include the _.asciidoctorconfig_ files in your root document and use the same settings to render your final document.
+### Generating a .asciidoctorconfig file during project build 
+
+For Gradle there is an _asciidoctorEditorConfig_ task available to create a .asciidoctorconfig during build time. See https://github.com/asciidoctor/asciidoctor-gradle-plugin/blob/development-3.x/docs/src/docs/asciidoc/parts/asciidoctoreditorconfig-plugin.adoc[the docs for upcoming 3.2 release] for more details.
+
+### Using the .asciidoctorconfig file for rendering regular AsciiDoc documents
+
+While this is currently only supported by the IntelliJ plugin, you can use AsciiDoc's include syntax to include the _.asciidoctorconfig_ files in your root document and use the same settings to render your final document.
 
 ----
 // root.adoc
