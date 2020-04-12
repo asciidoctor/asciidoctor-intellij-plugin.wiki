@@ -46,7 +46,7 @@ The internal order of processing is as follows:
 
 ### Generating a .asciidoctorconfig file during project build 
 
-For Gradle there will be an _asciidoctorEditorConfig_ task available to create a .asciidoctorconfig via a build task. See https://github.com/asciidoctor/asciidoctor-gradle-plugin/blob/development-3.x/docs/src/docs/asciidoc/parts/asciidoctoreditorconfig-plugin.adoc[the docs for upcoming 3.2 release] for more details.
+For Gradle is an _asciidoctorEditorConfig_ task available to create a .asciidoctorconfig via a build task. See https://github.com/asciidoctor/asciidoctor-gradle-plugin/blob/master/docs/src/docs/asciidoc/parts/asciidoctoreditorconfig-plugin.adoc[the docs for the 3.2+ release] for more details.
 
 ### Using the .asciidoctorconfig file for rendering regular AsciiDoc documents
 
