@@ -12,11 +12,11 @@ The plugin sets the variable _env-idea_ to _defined_, therefore the following wo
 
 ----
 \ifndef::env-idea[]
-// render this text only WHEN NOT running IntelliJ Asciidoctor Plugin
+render this text only WHEN NOT running IntelliJ Asciidoctor Plugin
 \endif::[]
 
 \ifdef::env-idea[]
-// render this text only ONLY IF running IntelliJ Asciidoctor Plugin
+render this text only ONLY IF running IntelliJ Asciidoctor Plugin
 \endif::[]
 ----
 
@@ -24,10 +24,10 @@ The plugin sets the variable _env_ to the value _idea_, therefore the following 
 
 ----
 \ifeval::[{env}!=idea]
-// render this text only WHEN NOT running IntelliJ Asciidoctor Plugin
+render this text only WHEN NOT running IntelliJ Asciidoctor Plugin
 \endif::[]
 
 \ifeval::[{env}==idea]
-// render this text only ONLY IF running IntelliJ Asciidoctor Plugin
+render this text only ONLY IF running IntelliJ Asciidoctor Plugin
 \endif::[]
 ----
