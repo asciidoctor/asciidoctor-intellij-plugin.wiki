@@ -1,6 +1,8 @@
 // please keep the title of the page "Blurry preview", as it is linked in a notification of the plugin. 
 // if you change the title of the page, the link in the notification needs to change as well.
 
+:experimental:
+
 ## How do I know that I am affected?
 
 When you open the preview of the AsciiDoc Plugin, the preview is blurry: While the characters in the editor on the left look sharp, the characters in the preview on the right look blurry.
@@ -11,17 +13,24 @@ You can see examples of this in the https://youtrack.jetbrains.com/issue/IDEA-21
 
 The current combination seems to be: 
 
-* Operating System Windows 10
-* A high resolution display with a fractional scaling (for example 125% or 175%)
-* IntelliJ running on OpenJDK 8 / JetBrains Runtime 8
+* Operating System Windows 10, + 
+a high resolution display with a fractional scaling (for example 125% or 175%), +
+IntelliJ running on OpenJDK 8 / JetBrains Runtime 8
+
+* Operating System Linux (for example Fedora 31 Wayland), +
+a high resolution display with scaling factor 200% or more, +
+IntelliJ running on OpenJDK or JetBrains Runtime (any version)
 
 ## How do I fix this?
 
-There are two alternatives to fix this: configure options for JetBrains Runtime 8 or upgrade to JetBrains Runtime 11.
+There are two alternatives to fix this:
 
-### Stay on JetBrains Runtime 8 and set an additional property
+* For Linux users and users of JDK 8 configure option `sun.java2d.uiScale.enabled`
+* For Windows users it is sufficient to upgrade to JetBrains Runtime 11 
 
-* Go to "Help | Edit Custom VM Options..."
+### Set property `sun.java2d.uiScale.enabled`
+
+* Go to Menu entry menu:Help[Edit Custom VM Options...]
 * Remove any previous set option containing `sun.java2d.uiScale.enabled`
 * Add the following line to the options:
 +
