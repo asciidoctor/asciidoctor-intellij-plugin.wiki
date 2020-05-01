@@ -11,11 +11,13 @@ You can see examples of this in the https://youtrack.jetbrains.com/issue/IDEA-21
  
 ## When does this happen?
 
-The current combination seems to be: 
+The current combinations seems to be: 
 
 * Operating System Windows 10, + 
 a high resolution display with a fractional scaling (for example 125% or 175%), +
 IntelliJ running on OpenJDK 8 / JetBrains Runtime 8
+
+or
 
 * Operating System Linux (for example Fedora 31 Wayland), +
 a high resolution display with scaling factor 200% or more, +
