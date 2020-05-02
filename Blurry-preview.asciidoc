@@ -30,15 +30,18 @@ There are two alternatives to fix this:
 * For Linux users and users of JDK 8 configure option `sun.java2d.uiScale.enabled`
 * For Windows users it is sufficient to upgrade to JetBrains Runtime 11 
 
-### Set property `sun.java2d.uiScale.enabled`
+### Configure option `sun.java2d.uiScale.enabled`
 
-* Go to Menu entry menu:Help[Edit Custom VM Options...]
-* Remove any previous set option containing `sun.java2d.uiScale.enabled`
-* Add the following line to the options:
+Apply the following steps:
+
+. Go to Menu entry menu:Help[Edit Custom VM Options...]
+. Remove any previous set option containing `sun.java2d.uiScale.enabled`
+. Add the following line to the options:
 +
 ----
 -Dsun.java2d.uiScale.enabled=false
 ----
+. Restart the IDE
 
 ### Upgrade to JetBrains Runtime 11 for running the IDE 
 
