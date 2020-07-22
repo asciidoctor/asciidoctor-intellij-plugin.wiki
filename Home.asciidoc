@@ -1,5 +1,9 @@
+:homepage-url: https://intellij-asciidoc-plugin.ahus1.de/
+
 Welcome to the asciidoctor-intellij-plugin wiki!
 
 Please use the navigation on the right to select the topic you are interested in.
 
-You find a full list of features in our https://github.com/asciidoctor/asciidoctor-intellij-plugin/blob/master/FEATURES.adoc[Feature List].
+The content of this wiki is about to move to the link:{homepage-url}[homepage of the plugin].
+
+You find a full list of features in the link:{homepage-url}/docs/users-guide/features.html[feature list].
