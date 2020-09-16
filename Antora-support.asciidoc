@@ -1,6 +1,3 @@
-== About
-:experimental:
-
 This page has moved to https://intellij-asciidoc-plugin.ahus1.de/docs/users-guide/features/advanced/antora.html[the plugin's documentation site].
 
 Please update your links. This page is scheduled for deletion on 31.12.2021.
