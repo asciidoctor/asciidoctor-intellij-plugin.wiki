@@ -1,75 +1,8 @@
 == About
 :experimental:
 
-https://antora.org/[Antora] allows to write documentation web sites.
-It allows to combine documentation from multiple repositories into a single web site.
+This page has moved to https://intellij-asciidoc-plugin.ahus1.de/docs/users-guide/features/advanced/antora.html[the plugin's documentation site].
 
-Each documentation repository is grouped around a `antora.yml` file https://docs.antora.org/antora/2.2/component-structure/[with a common file structure]. 
+Please update your links. This page is scheduled for deletion on 31.12.2021.
 
-== Pre-Requisites
-
-You need to upgrade to version 0.30.31 or later of the plugin.
-Initial support has been added in issue https://github.com/asciidoctor/asciidoctor-intellij-plugin/issues/373[#373].
-
-== Detection of Antora
-
-The plugin will activate Antora support once it finds a file `antora.yml`. 
-Antora will be active for all AsciiDoc files located in folders below such a file.
-
-== Support provided by the plugin
-
-Once the plugin detects Antora, it activates the following Features:
-
-For include and xref macros the plugin supports the Antora families as long as it can resolve the references in the current project. 
-For references outside the current module or component it locates antora.yml files find the targets of the references.
-
-It sets multiple attributes to allow referencing files with the current Antora module:
-
-imagesdir:: pointing to `images` of the current module (or `assets/images`, the Antora pre-2.1 style, if that folder exists)
-
-partialsdir:: pointing to `partials` of the current module (or `pages/_partials`, the Antora pre-1.1 style, if that folder exists) 
-
-attachmentsdir:: pointing to `attachments` of the current module (or `assets/attachments`, the Antora pre-2.1 style, if that folder exists)
-
-examplesdir:: pointing to `examples` of the current module
-
-Any of these attributes is set only if the directory exists. While `imagesdir` and `attachmentsdir` use a relative path so that they work best with image and link macros, `examplesdir` and `partialsdir` use an absolute path that works best with includes macros.
-
-This enables the following to work both in the editor and the preview. In the editor the user can autocomplete file names using kbd:[Ctrl+Space] and can navigate to a folder or file using kbd:[Ctrl+B]. The Preview renders images, includes and links.
-
-[source,asciidoc]
-------
-// images from the assets/images folder - no prefix necessary as imagesdir attribute is set
-image::animage.png[some image]
-
-// offer downloads
-link:{attachmentsdir}/file.zip[Download]
-
-// include content into a page
-\include::partial$some-recurring-content.adoc[]
-\include::{partialsdir}/some-recurring-content.adoc[]
-\include::component:module:partial$some-recurring-content.adoc[]
-
-// include snippets from examples
-[source,java]
-----
-\include::example$test.java[tags=e1]
-\include::{examplesdir}/test.java[tags=e1]
-\include::component:module:example$test.java[tags=e1]
-----
-
-// reference documents in the same module
-xref:mail-component.adoc[SMTP]
-xref:component:module:mail-component.adoc[SMTP]
-------
-
-== Example project
-
-Antora::
-Source code: https://docs.antora.org/antora/2.2/ +
-Site: https://gitlab.com/antora/antora/tree/v2.2.x/docs
-
-Apache Camel::
-Source code: https://github.com/apache/camel/tree/master/docs/user-manual +
-Site: https://camel.apache.org/manual/latest/
 
