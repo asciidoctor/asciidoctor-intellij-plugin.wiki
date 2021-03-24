@@ -1,1 +1,1 @@
-xref:sub#_heading[subfile]
+xref:sub{docfilesuffix}#_heading[subfile]
