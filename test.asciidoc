@@ -1,5 +1,0 @@
-outfilesuffix: {outfilesuffix}
-
-env: {env}
-
-link:sub{outfilesuffix}#_heading[subfile]
