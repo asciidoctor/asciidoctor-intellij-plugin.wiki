@@ -1,1 +1,5 @@
-xref:sub{docfilesuffix}#_heading[subfile]
+outfilesuffix: {outfilesuffix}
+
+env: {env}
+
+link:sub{outfilesuffix}#_heading[subfile]
